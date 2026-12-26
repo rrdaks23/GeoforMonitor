@@ -1,0 +1,69 @@
+:root {
+  --color-forest-900: #14532d;
+  --color-forest-700: #166534;
+  --color-forest-50: #f0fdf4;
+  --color-water-700: #0f766e;
+  --color-water-600: #0284c7;
+  --color-water-50: #f0fdfa;
+  --color-geothermal-700: #c2410c;
+  --color-geothermal-600: #d97706;
+  --color-geothermal-50: #fff7ed;
+  --color-community-canvas: #faf9f6;
+  --color-community-surface: #ffffff;
+  --color-community-muted: #f5f5f4;
+  --color-community-border: #d6d3d1;
+  --color-community-text: #1c1917;
+  --color-community-text-muted: #57534e;
+  --color-map-vegetation-diverging: #d8b365, #f5f5f5, #1b7837;
+  --color-map-risk-sequential: #4575b4, #fee090, #d73027;
+  --font-display: 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
+  --font-body: 'Inter', system-ui, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', Consolas, monospace;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --layout-header-height: 52px;
+  --layout-sidebar-width: 224px;
+  --layout-sidebar-collapsed-width: 60px;
+  --layout-map-panel-width: 310px;
+  --bp-mobile-max: 767px;
+  --bp-tablet-min: 768px;
+  --bp-desktop-min: 1280px;
+}
+
+[data-theme='dark'] {
+  --color-forest-900: #22c55e;
+  --color-forest-700: #16a34a;
+  --color-forest-50: #0f2419;
+  --color-water-700: #2dd4bf;
+  --color-water-600: #38bdf8;
+  --color-water-50: #0e2324;
+  --color-geothermal-700: #fb923c;
+  --color-geothermal-600: #fbbf24;
+  --color-geothermal-50: #26170f;
+  --color-community-canvas: #0c1110;
+  --color-community-surface: #141c19;
+  --color-community-muted: #1b2521;
+  --color-community-border: #26332e;
+  --color-community-text: #f5f5f4;
+  --color-community-text-muted: #a8a29e;
+}
+
+@media print {
+  [data-theme='dark'] {
+    --color-forest-900: #14532d;
+    --color-forest-700: #166534;
+    --color-forest-50: #f0fdf4;
+    --color-water-700: #0f766e;
+    --color-water-600: #0284c7;
+    --color-water-50: #f0fdfa;
+    --color-geothermal-700: #c2410c;
+    --color-geothermal-600: #d97706;
+    --color-geothermal-50: #fff7ed;
+    --color-community-canvas: #faf9f6;
+    --color-community-surface: #ffffff;
+    --color-community-muted: #f5f5f4;
+    --color-community-border: #d6d3d1;
+    --color-community-text: #1c1917;
+    --color-community-text-muted: #57534e;
+  }
+}
