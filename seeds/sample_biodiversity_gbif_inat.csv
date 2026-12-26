@@ -1,0 +1,21 @@
+record_id,source,publisher_occurrence_id,scientific_name,taxon_family,iucn_status,observed_at,latitude,longitude,coord_uncertainty_m,evidence_tier,is_sensitive
+S01,inat,INAT-1001,Hylobates moloch,Hylobatidae,EN,2025-03-14,-6.7520,106.6710,15,research_grade,true
+S02,gbif,INAT-1001,Hylobates moloch,Hylobatidae,EN,2025-03-14,-6.7521,106.6711,15,research_grade,true
+S03,gbif,GBIF-2001,Panthera pardus,Felidae,VU,2025-05-02,-6.7810,106.7050,250,casual,true
+S04,inat,INAT-1002,Panthera pardus,Felidae,VU,2025-05-03,-6.7812,106.7052,200,casual,true
+S05,field,FIELD-3001,Nisaetus bartelsi,Accipitridae,EN,2025-06-11,-6.7300,106.6600,5,field,true
+S06,gbif,INAT-1003,Nisaetus bartelsi,Accipitridae,EN,2025-06-11,-6.7995,106.7195,30,research_grade,true
+S07,inat,INAT-1004,Rana chalconota,Ranidae,LC,2025-02-08,-6.7645,106.6560,20,research_grade,false
+S08,gbif,GBIF-2002,Chalcorana chalconota,Ranidae,LC,2025-02-08,-6.7646,106.6561,20,research_grade,false
+S09,gbif,GBIF-2003,Varanus salvator,Varanidae,LC,2025-01-19,-6.7420,106.6890,40,casual,false
+S10,inat,INAT-1005,Macaca fascicularis,Cercopithecidae,LC,2025-04-03,-6.7350,106.6980,25,research_grade,false
+S11,gbif,INAT-1005,Macaca fascicularis,Cercopithecidae,LC,2025-04-03,-6.7350,106.6981,25,research_grade,false
+S12,field,FIELD-3002,Presbytis comata,Cercopithecidae,EN,2025-07-22,-6.7255,106.6675,5,field,true
+S13,gbif,GBIF-2004,Rafflesia patma,Rafflesiaceae,CR,2025-08-05,-6.8020,106.6830,100,casual,true
+S14,inat,INAT-1006,Microhyla achatina,Microhylidae,LC,2025-03-27,-6.7710,106.6620,15,research_grade,false
+S15,gbif,GBIF-2005,Rhacophorus margaritifer,Rhacophoridae,LC,2025-03-28,-6.7715,106.6625,20,casual,false
+S16,inat,INAT-1007,Muntiacus muntjak,Cervidae,LC,2025-05-16,-6.7480,106.7120,30,research_grade,false
+S17,gbif,GBIF-2006,Hystrix javanica,Hystricidae,LC,2025-06-02,-6.7590,106.7010,50,casual,false
+S18,field,FIELD-3003,Castanopsis argentea,Fagaceae,LC,2025-09-09,-6.7330,106.6760,3,field,false
+S19,gbif,GBIF-2007,Cyathea contaminans,Cyatheaceae,LC,2025-02-21,-6.7880,106.6690,25,casual,false
+S20,inat,INAT-1008,Elaeocarpus grandiflorus,Elaeocarpaceae,LC,2025-04-18,-6.7660,106.7080,20,research_grade,false
