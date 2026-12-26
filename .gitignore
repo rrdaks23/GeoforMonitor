@@ -1,0 +1,48 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+gee-key.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-error.log*
+
+# Local data & uploads (raw layer stays out of git)
+data/
+uploads/
+minio-data/
+pgdata/
+*.tif
+*.tiff
+*.gpkg
+*.zip
+!seeds/*.zip
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
